@@ -19,8 +19,9 @@ else:
 
         except ImportError:
             raise ImportError(
-                "No compatible version of PyMC found. "
-                "Please install either pymc3 or pymc>=4."
+                "No compatible version of PyMC found. Install PyMC 5 with "
+                "'pip install \"exoplanet[pymc]\"' or PyMC3 with "
+                "'pip install \"exoplanet[pymc3]\"'."
             )
 
 if USING_PYMC3:
